@@ -8,7 +8,7 @@ st.caption("Your PDF files are processed only for conversion."
            " No files are stored, shared, or retained after processing."
            )
 
-st.caption("trust me n_n"
+st.caption("trust me :D"
            )
 
 uploaded_file = st.file_uploader(
